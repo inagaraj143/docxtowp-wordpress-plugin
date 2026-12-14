@@ -91,7 +91,7 @@ One feature per release, in the free plugin and Pro on the same day:
 
 | Planned | Free | Pro | Feature |
 |---|---|---|---|
-| 16 Dec 2026 | 1.5.6 | 1.6.6 | **Picture and table captions** from Word's Insert Caption become real block captions |
+| 15 Dec 2026 | 1.5.6 | 1.6.6 | **Picture and table captions** from Word's Insert Caption become real block captions |
 | 18 Dec 2026 | 1.5.7 | 1.6.7 | **Section groups:** each heading and its content wrapped in a `<section>`, nested by level (optional). Pro also adds sections to existing posts in bulk, by post type and category |
 | 20 Dec 2026 | 1.5.8 | 1.6.8 | **Footnote pop-ups** on hover or tap |
 | 22 Dec 2026 | 1.5.9 | 1.6.9 | **More embeds:** Dailymotion, TED, TikTok, Spotify and SoundCloud |
