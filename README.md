@@ -87,12 +87,17 @@ Tested with WordPress 7.2, and the newest Pro releases on the What's New screen.
 
 ### Roadmap
 
-**DocxToWP Pro 1.6.6: WP-CLI**<br>
-<sub>In development · planned for January 2027</sub>
+One feature per release, in the free plugin and Pro on the same day:
 
-Import, bulk import and repair from the command line, for agencies and scripted migrations.
-
-- `wp docxtowp import`, `bulk` (with a dry run and one-post-a-day scheduling) and `repair` commands.
+| Planned | Free | Pro | Feature |
+|---|---|---|---|
+| 16 Dec 2026 | 1.5.6 | 1.6.6 | **Picture and table captions** from Word's Insert Caption become real block captions |
+| 18 Dec 2026 | 1.5.7 | 1.6.7 | **Section groups:** each heading and its content wrapped in a `<section>`, nested by level (optional). Pro also adds sections to existing posts in bulk, by post type and category |
+| 20 Dec 2026 | 1.5.8 | 1.6.8 | **Footnote pop-ups** on hover or tap |
+| 22 Dec 2026 | 1.5.9 | 1.6.9 | **More embeds:** Dailymotion, TED, TikTok, Spotify and SoundCloud |
+| 26 Dec 2026 | | 1.6.10 | **SEOPress** support and image links downloaded into the Media Library |
+| January 2027 | | 1.7.0 | **WP-CLI:** `wp docxtowp import`, `bulk` (with a dry run) and `repair` |
+| January 2027 | | 1.7.1 | **Linked documents:** posts stay in sync with their Google Doc; changes wait for your approval |
 
 **[See the development roadmap →](https://docxtowp.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=roadmap#roadmap)** · Missing something? **[Request a feature →](https://docxtowp.com/feature-request?utm_source=github&utm_medium=readme&utm_campaign=roadmap)**
 
