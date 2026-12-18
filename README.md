@@ -61,29 +61,30 @@ DocxToWP reads the `.docx` file itself instead of the clipboard. Each heading, p
 - **AI improves drafts:** Claude or Cursor fixes the failed SEO checks on an imported draft. Every change is saved as a revision you can undo. Off until you turn it on.
 - **AI suggests updates to published posts:** the AI works on a copy, and the live post changes only when you approve it. Off until you turn it on.
 - **Repair older imports:** one button corrects tags and Yoast fields on posts imported by earlier versions.
+- **Add sections to existing posts:** gives any block post a `<section>` per heading, in bulk, with a revision first and an undo for the whole run.
 
 ## What's new
 
-### DocxToWP Pro 1.6.5: New Screens
-<sub>Released December 12, 2026</sub>
+### DocxToWP Pro 1.6.7: Section Groups
+<sub>Released December 18, 2026</sub>
 
-A cleaner, simpler look for every DocxToWP Pro screen, with what is new and what is coming shown inside the plugin.
+Each heading and everything under it in its own section, for imports and for the posts you already have.
 
-- One header on every screen with the version, your licence and a tab for each screen.
-- A feature request form in the header, and a What's New screen with release notes, what is coming next and help articles.
-- Settings in tabs and cards with on/off switches, and a tidier Import screen. Tested with WordPress 7.2.
+- **Section groups** (optional): each Heading 2 to 6 and its content goes into a Group block saved as `<section>`, with smaller headings nested inside bigger ones. Footnotes stay outside.
+- **Add sections to existing posts:** choose a post type, categories and statuses, check how many posts will change, then run it. Each post is saved as a revision first, and a whole run can be undone.
+
+Pro 1.6.6 (15 December) added picture and table captions from Word's Insert Caption.
 
 **[See the full Pro changelog →](https://docxtowp.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=changelog)**
 
-### DocxToWP (free) 1.5.5: WordPress 7.2
-<sub>Released December 12, 2026</sub>
+### DocxToWP (free) 1.5.7: Section Groups
+<sub>Released December 18, 2026</sub>
 
-Tested with WordPress 7.2, and the newest Pro releases on the What's New screen.
+- **Section groups** (optional): each Heading 2 to 6 and everything under it goes into a section block, nested by heading level, for a proper page outline. Footnotes stay outside.
 
-- Tested with WordPress 7.2.
-- What's New: Pro 1.6.4 (AI improves published posts) and 1.6.5 (new screens) move from Coming next to the Pro release notes.
+Free 1.5.6 (15 December) added picture and table captions from Word's Insert Caption.
 
-**[See the full free plugin changelog →](https://docxtowp.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=changelog#free-1.5.5)**
+**[See the full free plugin changelog →](https://docxtowp.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=changelog#free-1.5.7)**
 
 ### Roadmap
 
@@ -91,8 +92,6 @@ One feature per release, in the free plugin and Pro on the same day:
 
 | Planned | Free | Pro | Feature |
 |---|---|---|---|
-| 15 Dec 2026 | 1.5.6 | 1.6.6 | **Picture and table captions** from Word's Insert Caption become real block captions |
-| 18 Dec 2026 | 1.5.7 | 1.6.7 | **Section groups:** each heading and its content wrapped in a `<section>`, nested by level (optional). Pro also adds sections to existing posts in bulk, by post type and category |
 | 20 Dec 2026 | 1.5.8 | 1.6.8 | **Footnote pop-ups** on hover or tap |
 | 22 Dec 2026 | 1.5.9 | 1.6.9 | **More embeds:** Dailymotion, TED, TikTok, Spotify and SoundCloud |
 | 26 Dec 2026 | | 1.6.10 | **SEOPress** support and image links downloaded into the Media Library |
