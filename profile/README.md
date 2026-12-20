@@ -65,26 +65,26 @@ DocxToWP reads the `.docx` file itself instead of the clipboard. Each heading, p
 
 ## What's new
 
-### DocxToWP Pro 1.6.7: Section Groups
-<sub>Released December 18, 2026</sub>
+### DocxToWP Pro 1.6.8: Footnote Pop-ups
+<sub>Released December 20, 2026</sub>
 
-Each heading and everything under it in its own section, for imports and for the posts you already have.
+Read a footnote without leaving your place in the article.
 
-- **Section groups** (optional): each Heading 2 to 6 and its content goes into a Group block saved as `<section>`, with smaller headings nested inside bigger ones. Footnotes stay outside.
-- **Add sections to existing posts:** choose a post type, categories and statuses, check how many posts will change, then run it. Each post is saved as a revision first, and a whole run can be undone.
+- **Footnote pop-ups:** hover over or tap a footnote number to read the note in a small pop-up, the way Wikipedia does. The notes still sit at the end of the post.
+- Works on every post with footnotes, in the block editor, the classic editor or an Elementor layout, including ones imported before. A setting, on by default, turns it off.
 
-Pro 1.6.6 (15 December) added picture and table captions from Word's Insert Caption.
+Pro 1.6.7 (18 December) added section groups and a tool that adds sections to the posts you already have.
 
 **[See the full Pro changelog →](https://docxtowp.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=changelog)**
 
-### DocxToWP (free) 1.5.7: Section Groups
-<sub>Released December 18, 2026</sub>
+### DocxToWP (free) 1.5.8: Footnote Pop-ups
+<sub>Released December 20, 2026</sub>
 
-- **Section groups** (optional): each Heading 2 to 6 and everything under it goes into a section block, nested by heading level, for a proper page outline. Footnotes stay outside.
+- **Footnote pop-ups:** hover over or tap a footnote number to read the note in a small pop-up, without scrolling to the end. Works on posts imported before too, and a setting turns it off.
 
-Free 1.5.6 (15 December) added picture and table captions from Word's Insert Caption.
+Free 1.5.7 (18 December) added optional section groups for a proper page outline.
 
-**[See the full free plugin changelog →](https://docxtowp.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=changelog#free-1.5.7)**
+**[See the full free plugin changelog →](https://docxtowp.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=changelog#free-1.5.8)**
 
 ### Roadmap
 
@@ -92,7 +92,6 @@ One feature per release, in the free plugin and Pro on the same day:
 
 | Planned | Free | Pro | Feature |
 |---|---|---|---|
-| 20 Dec 2026 | 1.5.8 | 1.6.8 | **Footnote pop-ups** on hover or tap |
 | 22 Dec 2026 | 1.5.9 | 1.6.9 | **More embeds:** Dailymotion, TED, TikTok, Spotify and SoundCloud |
 | 26 Dec 2026 | | 1.6.10 | **SEOPress** support and image links downloaded into the Media Library |
 | January 2027 | | 1.7.0 | **WP-CLI:** `wp docxtowp import`, `bulk` (with a dry run) and `repair` |
